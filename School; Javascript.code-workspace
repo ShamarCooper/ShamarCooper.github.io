@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../School; Javascript"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"terminal.integrated.automationProfile.linux": {
+
+		},
+		"terminal.integrated.defaultProfile.osx": "bash",
+		"liveServer.settings.multiRootWorkspaceName": "Web Development "
+	}
+}
